@@ -1,1 +1,1 @@
-Day 1: set up tools,created repo
+Day 1: set up tools,created reository
